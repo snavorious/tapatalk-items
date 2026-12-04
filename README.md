@@ -2,7 +2,7 @@
 
 The seeder half of a two-stage ArchiveTeam-style project for
 Tapatalk-enabled forums.
-[`tapatalk-grab`](https://github.com/kanuvutiq/tapatalk-grab)'s
+[`tapatalk-grab`](https://github.com/snavorious/tapatalk-grab)'s
 `pipeline.py` is stage two: it consumes `forum:<api_url>|<forum_id>` items
 a tracker hands it. This is stage one.
 
